@@ -1,0 +1,1 @@
+1. Go to this link: https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-fed/-/blob/master/docs/DEPLOY_HOME.md
